@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#211b16"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Naplóm"><link rel="manifest" href="/manifest.json"><title>Naplóm</title>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f7f5"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Naplóm"><link rel="manifest" href="/manifest.json"><title>Naplóm</title>
 <style>
 :root{color-scheme:dark;--bg:#101815;--panel:#19231e;--panel2:#202d26;--line:#304238;--text:#edf4ee;--muted:#9aa99f;--green:#9bd6ad;--green2:#294d38;--blue:#a9d8e8;--gold:#e7d39a;--red:#e59a91}
 .eyebrow{font-size:10px;letter-spacing:2px;font-weight:800;color:var(--green);display:block;margin-bottom:5px}.health-heading{display:flex;align-items:center;justify-content:space-between}.health-heading h2{font-size:24px;margin:0}.health-hero-icon{width:54px;height:54px;border-radius:18px;background:linear-gradient(145deg,#294d38,#1c3428);display:grid;place-items:center;font-size:27px}.health-main-tabs{margin:18px 0 0}.health-main-tabs button{min-height:48px;font-size:13px}.health-form-card{border-radius:24px}.health-form-card h2{font-size:22px;margin-bottom:14px}.health-form-card .seg button{min-height:46px}.health-form-card .field{margin:15px 0}.health-form-card input,.health-form-card textarea,.health-form-card select{border-radius:14px;padding:13px;background:#111d16}.health-form-card .primary{min-height:50px;letter-spacing:.2px}.health-main-tabs button.active{background:linear-gradient(135deg,#315d40,#244532)}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1c2b23 0,#101815 48%);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}button,input,textarea,select{font:inherit}header{padding:25px 18px 18px;max-width:980px;margin:auto}header h1{font-size:30px;letter-spacing:-1px;margin:0}header p{color:var(--muted);margin:3px 0 0;font-size:13px}.shell{max-width:980px;margin:auto;padding:0 14px 100px}.nav{display:flex;gap:7px;overflow:auto;padding:8px 0 14px;position:sticky;top:0;background:#101815ed;backdrop-filter:blur(14px);z-index:5}.nav button,.seg button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:10px 13px;border-radius:13px;white-space:nowrap;font-weight:650}.nav button.active,.seg button.active{background:var(--green2);color:#e9f6ec;border-color:#547e61}.view{display:none}.view.active{display:block}.card{background:linear-gradient(145deg,#1c2821,#17211c);border:1px solid var(--line);border-radius:20px;padding:17px;margin:0 0 13px;box-shadow:0 8px 24px #0002}.card h2{font-size:19px;margin:0 0 5px}.card h3{font-size:15px;margin:0 0 10px}.muted{color:var(--muted);font-size:13px}.date{font-size:12px;color:var(--green);font-weight:700;margin-bottom:8px}.field{margin:12px 0}.field label{display:block;color:var(--muted);font-size:12px;font-weight:700;margin-bottom:6px}input,textarea,select{width:100%;background:#101a15;border:1px solid #3a4c40;color:var(--text);border-radius:11px;padding:11px;outline:none}textarea{min-height:78px;resize:vertical}input[type=file]{padding:8px}input[type=checkbox]{width:18px;height:18px;accent-color:#8acb9c;vertical-align:middle}.btn{border:0;border-radius:12px;padding:11px 14px;background:var(--panel2);color:var(--text);font-weight:700;cursor:pointer}.primary{background:#39664a;color:white}.danger{color:#ffc4bc;background:#492c29}.soft{background:#273b30;color:#c8e9d0}.btn.full{width:100%;margin-top:8px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.seg{display:flex;gap:7px;margin:12px 0}.seg button{flex:1}.entry{border:1px solid var(--line);border-radius:15px;padding:13px;margin:9px 0;background:#17221c}.entrytop{display:flex;justify-content:space-between;gap:10px;align-items:center}.tag{font-size:11px;border-radius:30px;padding:4px 9px;background:#2c4937;color:#c9ecd1}.tag.blue{background:#243f49;color:#c4e6f0}.entry p{white-space:pre-wrap;margin:9px 0}.photos{display:flex;gap:7px;overflow:auto;margin-top:8px}.photos img{width:92px;height:92px;object-fit:cover;border-radius:10px}.empty{padding:22px;text-align:center;border:1px dashed #405247;border-radius:14px;color:var(--muted)}.calendar-head{display:flex;justify-content:space-between;align-items:center;margin:10px 0}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.dayname,.day{padding:8px 2px;text-align:center;font-size:12px}.dayname{color:var(--muted)}.day{background:#17231c;border:1px solid transparent;border-radius:10px;min-height:53px;color:var(--text);cursor:pointer}.day.dim{opacity:.35}.day.selected{border-color:var(--green);background:#294333}.dots{display:flex;justify-content:center;gap:3px;margin-top:5px}.dot{width:5px;height:5px;border-radius:50%;background:var(--green)}.dot.blue{background:var(--blue)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}.check{display:flex;gap:8px;align-items:flex-start;background:#202e25;padding:10px;border-radius:11px;font-size:13px}.check input{flex:0 0 18px}.affirm{background:#2b3b2e;color:#cce9d0;border:1px solid #435b47;padding:13px;border-radius:14px;margin:12px 0;font-weight:650}.hidden{display:none!important}.filter{display:flex;gap:7px;flex-wrap:wrap}.filter button{border:1px solid var(--line);border-radius:30px;background:transparent;color:var(--muted);padding:7px 11px}.filter button.active{background:var(--green2);color:white}.task{display:flex;gap:10px;align-items:flex-start;padding:12px;background:#17221c;border:1px solid var(--line);border-radius:13px;margin:8px 0}.task.done .taskname{text-decoration:line-through;color:var(--muted)}.taskbody{flex:1;min-width:0}.taskmeta{font-size:12px;color:var(--muted)}.small{font-size:12px;color:var(--muted)}@media(max-width:560px){header{padding-top:19px}.nav{margin:0 -2px}.checks{grid-template-columns:1fr}.card{padding:15px}.day{min-height:48px;font-size:11px}}
@@ -99,6 +99,85 @@ input::placeholder,textarea::placeholder{color:#8e7c69}
 .home-next-task p{margin:0;line-height:1.4}
 @media(min-width:700px){.bottom-nav{left:50%;right:auto;width:min(700px,100%);transform:translateX(-50%);border:1px solid #5a4837;border-bottom:0;border-radius:18px 18px 0 0}}
 @media(max-width:380px){.bottom-nav{padding-left:8px;padding-right:8px}.bottom-nav button small{font-size:9px}}
+
+
+/* Bright, calm wellbeing design */
+:root{
+ color-scheme:light;
+ --bg:#f5f7f5;--panel:#ffffff;--panel2:#edf3ef;--line:#e2e9e4;
+ --text:#26352e;--muted:#78877e;--green:#4d8068;--green2:#e1eee6;
+ --blue:#6c9295;--gold:#b58a4d;--red:#b96b62;
+}
+html{background:var(--bg)}
+body{background:#f5f7f5;color:var(--text)}
+header{padding:28px 20px 20px}
+header h1{font-size:29px;letter-spacing:-1.1px;color:#26382f}
+header p{color:#819087}
+.shell{max-width:900px}
+.card{background:#fff;border:1px solid #e4ebe6;border-radius:22px;box-shadow:0 5px 22px rgba(37,62,47,.055);padding:19px}
+.card h2,.card h3{color:#2c3c33}
+.muted,.small,.taskmeta{color:#7b8981}
+.eyebrow,.date{color:#57816c}
+.section-kicker{color:#89968e;letter-spacing:1.6px}
+input,textarea,select{background:#fbfcfb;border:1px solid #dfe7e1;color:#2d3b33;border-radius:13px}
+input:focus,textarea:focus,select:focus{border-color:#82a993;box-shadow:0 0 0 3px rgba(104,151,121,.12)}
+input::placeholder,textarea::placeholder{color:#a1ada5}
+.field label{color:#748279}
+.btn{background:#edf2ee;color:#3d5547;border-radius:13px}
+.primary{background:#56836b;color:#fff}
+.primary:hover{background:#456f59}
+.soft{background:#e8f1eb;color:#456b54}
+.danger{background:#f8eae7;color:#9b5148}
+.nav{background:rgba(245,247,245,.94)}
+.nav button,.seg button{background:#fff;color:#718077;border-color:#e1e9e3}
+.nav button.active,.seg button.active{background:#e1eee6;color:#416c54;border-color:#c8dfd0}
+.entry{background:#fbfcfb;border:1px solid #e3eae5;border-radius:17px}
+.tag{background:#e6f0e9;color:#4e765d}
+.tag.blue{background:#e8f0f1;color:#587c80}
+.empty{border:1px dashed #d4dfd7;color:#849188}
+.day{background:#fff;color:#425249;border-color:#edf1ee}
+.day.selected{background:#e3efe7;border-color:#76a287;color:#315b43}
+.dayname{color:#89968e}
+.dot{background:#5b9671}.dot.blue{background:#73999b}
+.check{background:#f2f6f3;color:#43554a}
+.affirm{background:#edf5ef;color:#466b53;border-color:#d6e7db}
+.filter button{border-color:#dce6df;color:#748279}
+.filter button.active{background:#e1eee6;color:#416c54}
+.task{background:#fbfcfb;border-color:#e3eae5}
+.health-form-card input,.health-form-card textarea,.health-form-card select{background:#fbfcfb}
+.health-main-tabs button.active{background:#e1eee6;color:#416c54}
+.health-hero-icon{background:linear-gradient(145deg,#e9f2ec,#dcebe1);color:#4d8068}
+.divider{background:#e3eae5}
+.welcome{background:linear-gradient(120deg,#e8f1eb,#f2f6f2);color:#2d4537;border:1px solid #dce9df;box-shadow:none}
+.welcome .date,.welcome .eyebrow{color:#56836b}
+.welcome h2{color:#2d4537}
+.welcome .muted{color:#718379}
+.welcome-mark{background:#dcebe1;color:#56836b}
+.home-program{background:#fff}
+.home-program-icon{background:#e8f1eb;color:#56836b}
+.home-progress-track{background:#e8eee9}
+.home-progress-track div{background:#6e9a7c}
+.tile{background:#fff;color:#2d3d33;border:1px solid #e3eae5;box-shadow:0 4px 16px rgba(37,62,47,.045);border-radius:21px}
+.tile-feature{background:linear-gradient(145deg,#f4f8f5,#fff)}
+.tile-help{background:linear-gradient(145deg,#f2f6f6,#fff)}
+.tile-desc{color:#7b8981}
+.tile-arrow{color:#56836b}
+.summary-grid .card{background:#fff}
+.program-progress{background:#edf4ef;color:#2e4938;border:1px solid #dce9df}
+.program-progress .progress-top span{color:#6e8978}
+.program-progress .progress-track{background:#dce8df}
+.program-progress .progress-track div{background:#6d987b}
+.program-task{border-color:#e6ece7}
+.program-task input{accent-color:#56836b}
+.safety-note{background:#fff7e9;border-color:#f0e2c6;color:#796342}
+.safety-note strong{color:#956d35}
+.bottom-nav{background:rgba(255,255,255,.96);border-top:1px solid #e1e9e3;box-shadow:0 -5px 22px rgba(37,62,47,.08)}
+.bottom-nav button{color:#849188}
+.bottom-nav button.active{background:#e5f0e8;color:#426b53}
+.home-progress-track{background:#e8eee9}
+.image-lightbox{background:rgba(24,34,28,.94)}
+.image-lightbox .lightbox-close{background:#fff;color:#26352e}
+@media(min-width:700px){.bottom-nav{border:1px solid #e1e9e3;border-bottom:0}}
 
 </style></head><body>
 <header><h1>Naplóm</h1><p>Észrevenni, megélni, megőrizni.</p></header>
