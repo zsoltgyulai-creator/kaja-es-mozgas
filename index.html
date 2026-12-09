@@ -77,12 +77,41 @@ input::placeholder,textarea::placeholder{color:#8e7c69}
 
 /* New dashboard and wellbeing modules */
 .welcome{padding:22px 21px 20px;border-radius:26px;background:linear-gradient(135deg,#3b2b20,#60452f);color:#fff3e5;margin:2px 0 24px;box-shadow:0 12px 30px #0002}.welcome .date,.welcome .eyebrow{color:#e4c49a}.welcome h2{font-size:29px;letter-spacing:-.7px;margin:2px 0}.welcome .muted{color:#dfcbb5}.welcome-title{display:flex;justify-content:space-between;align-items:center}.welcome-mark{width:62px;height:62px;border-radius:22px;background:#ffffff17;display:grid;place-items:center;font-size:35px;color:#edcf9f}.section-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:var(--muted);margin:18px 2px 11px}.tile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile{min-height:164px;text-align:left;border:1px solid var(--line);border-radius:21px;padding:16px;background:linear-gradient(145deg,#2c241d,#211b16);color:var(--text);display:flex;flex-direction:column;align-items:flex-start;cursor:pointer;box-shadow:0 7px 20px #0002}.tile-feature{background:linear-gradient(145deg,#403020,#2b2118)}.tile-help{background:linear-gradient(145deg,#3a3730,#26221d)}.tile-icon{font-size:24px;margin-bottom:12px}.tile-title{font-size:16px;font-weight:800}.tile-desc{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.4}.tile-arrow{font-size:11px;font-weight:750;color:#d4a66f;margin-top:auto;padding-top:12px}.summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.summary-grid .card{margin:0}.summary-value{font-size:13px;margin-top:8px}.fineprint,.safety-note{font-size:11px;color:var(--muted);line-height:1.55;margin:18px 3px}.page-intro{padding:4px 2px 14px}.page-intro h2{font-size:27px;margin:7px 0}.back-home{border:0;background:transparent;color:var(--muted);padding:5px 0 14px;font-weight:700}.rating-question{padding:13px 0;border-bottom:1px solid var(--line)}.rating-question label{display:block;font-weight:700;font-size:14px}.rating-question input{margin:12px 0 2px;padding:0;accent-color:#c49a69}.range-ends{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:var(--muted)}.program-progress{padding:16px;background:#3a2b20;border-radius:18px;color:#fff0df;margin-bottom:13px}.progress-top{display:flex;justify-content:space-between;gap:10px;font-size:13px}.progress-top span{color:#e0c39e}.progress-track{height:7px;background:#ffffff25;border-radius:8px;margin-top:12px;overflow:hidden}.progress-track div{height:100%;width:0;background:#d9b17c;border-radius:8px;transition:width .2s}.program-task{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}.program-task:last-child{border:0}.program-task input{width:19px;height:19px;flex:0 0 19px;margin-top:2px;accent-color:#ba9569}.program-task span{display:flex;flex-direction:column;gap:3px}.program-task small{font-size:12px;color:var(--muted)}.program-task:has(input:checked) strong{text-decoration:line-through;color:var(--muted)}.safety-note{padding:13px;background:#392a22;border:1px solid #6b4c39;border-radius:14px}.safety-note strong{color:#e5c39c}@media(max-width:560px){.tile-grid{gap:9px}.tile{min-height:157px;padding:14px}.tile-title{font-size:15px}.summary-grid{grid-template-columns:1fr}.welcome{padding:19px}.welcome-mark{width:52px;height:52px}}
+
+/* Updated mobile-first navigation and dashboard */
+.shell{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+.bottom-nav{position:fixed;z-index:100;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:8px max(14px,calc((100vw - 700px)/2)) calc(8px + env(safe-area-inset-bottom));background:rgba(35,28,22,.96);border-top:1px solid #5a4837;backdrop-filter:blur(18px);box-shadow:0 -8px 26px #0002}
+.bottom-nav button{min-width:0;border:0;border-radius:13px;background:transparent;color:#c5b5a3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:5px 2px;cursor:pointer}
+.bottom-nav button span{font-size:19px;line-height:1.2}
+.bottom-nav button small{font-size:10px;font-weight:700;letter-spacing:.1px}
+.bottom-nav button.active{background:#60472f;color:#fff1df}
+.home-program{padding:18px;margin-bottom:20px}
+.home-program-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.home-program-top h3{margin:2px 0 12px;font-size:18px}
+.home-program-icon{width:44px;height:44px;border-radius:15px;background:#57402b;display:grid;place-items:center;font-size:23px}
+.home-progress-row{display:flex;justify-content:space-between;gap:10px;font-size:12px;margin:2px 0 8px}
+.home-progress-row span{color:var(--muted);white-space:nowrap}
+.home-progress-track{height:7px;background:#ffffff20;border-radius:9px;overflow:hidden}
+.home-progress-track div{height:100%;width:0;background:#d9b17c;border-radius:9px;transition:width .2s}
+.home-next-task{display:flex;flex-direction:column;gap:4px;padding:13px 0 4px}
+.home-next-task .small{font-size:10px;letter-spacing:1.2px;font-weight:800}
+.home-next-task strong{font-size:15px}
+.home-next-task p{margin:0;line-height:1.4}
+@media(min-width:700px){.bottom-nav{left:50%;right:auto;width:min(700px,100%);transform:translateX(-50%);border:1px solid #5a4837;border-bottom:0;border-radius:18px 18px 0 0}}
+@media(max-width:380px){.bottom-nav{padding-left:8px;padding-right:8px}.bottom-nav button small{font-size:9px}}
+
 </style></head><body>
 <header><h1>Naplóm</h1><p>Észrevenni, megélni, megőrizni.</p></header>
 <main class="shell">
-<nav class="nav"><button class="active" data-view="home">⌂ Kezdőlap</button><button data-view="journal">📖 Életnapló</button><button data-view="health">🌿 Egészség</button><button data-view="calendar">🗓️ Naptár</button><button data-view="profile">🪞 Önismeret</button><button data-view="program">🌱 Program</button><button data-view="quickhelp">🧭 Azonnali segítség</button></nav>
 <section id="home" class="view active">
 <div class="welcome"><div class="date" id="todayDate"></div><div class="welcome-title"><div><span class="eyebrow">SZEMÉLYES JÓLLÉTI NAPLÓ</span><h2>Jó, hogy itt vagy.</h2><p class="muted">Egy kis figyelem magadra – minden nap számít.</p></div><div class="welcome-mark">✦</div></div></div>
+<div class="home-program card">
+  <div class="home-program-top"><div><span class="eyebrow">A TE FEJLŐDÉSI UTAD</span><h3>Haladj a saját tempódban.</h3></div><span class="home-program-icon">🌱</span></div>
+  <div class="home-progress-row"><strong>1. hét · Figyelem önmagamra</strong><span id="homeProgramCount">0 / 5</span></div>
+  <div class="home-progress-track"><div id="homeProgramBar"></div></div>
+  <div class="home-next-task"><span class="small">KÖVETKEZŐ LÉPÉS</span><strong id="homeTaskTitle">A mai feladat betöltése…</strong><p id="homeTaskDescription" class="muted">Egy rövid gyakorlat, csak a mai napra.</p></div>
+  <button class="btn primary full" onclick="go('program')">Program folytatása →</button>
+</div>
 <div class="section-kicker">A TE TEREID</div>
 <div class="tile-grid">
 <button class="tile tile-feature" onclick="go('profile')"><span class="tile-icon">🪞</span><span class="tile-title">Önismereti profil</span><span class="tile-desc">Ismerd meg, mi foglalkoztat most.</span><span class="tile-arrow">Megnyitás →</span></button>
@@ -161,6 +190,12 @@ input::placeholder,textarea::placeholder{color:#8e7c69}
 <div class="safety-note"><strong>Fontos:</strong> ez a funkció általános önsegítő ötleteket ad, nem krízisellátás és nem helyettesít szakembert. Ha közvetlen veszélyben vagy, vagy attól tartasz, hogy kárt tehetsz magadban vagy másban, kérj azonnali személyes segítséget, hívd a 112-t.</div>
 </section>
 </main>
+<nav class="bottom-nav" aria-label="Fő navigáció">
+  <button class="active" data-view="home" aria-label="Kezdőlap"><span>⌂</span><small>Kezdőlap</small></button>
+  <button data-view="program" aria-label="Program"><span>🌱</span><small>Program</small></button>
+  <button data-view="journal" aria-label="Napló"><span>📖</span><small>Napló</small></button>
+  <button data-view="profile" aria-label="Profil"><span>🪞</span><small>Profil</small></button>
+</nav>
 <script>
 const DB='naplom-v1',STORE='items';
 const $=id=>document.getElementById(id),now=()=>new Date().toISOString(),isoToday=()=>{let d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')},uuid=()=>crypto.randomUUID();
@@ -170,8 +205,8 @@ function openDB(){return new Promise((ok,no)=>{let r=indexedDB.open(DB,1);r.onup
 function all(){return new Promise((ok,no)=>{let r=db.transaction(STORE).objectStore(STORE).getAll();r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
 function put(x){return new Promise((ok,no)=>{let t=db.transaction(STORE,'readwrite');t.objectStore(STORE).put(x);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
 function del(id){return new Promise((ok,no)=>{let t=db.transaction(STORE,'readwrite');t.objectStore(STORE).delete(id);t.oncomplete=ok;t.onerror=()=>no(t.error)})}
-function go(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.view===id));if(id==='journal')renderJournal();if(id==='health')renderHealth();if(id==='garden')renderHome();if(id==='calendar')renderAllCalendar();if(id==='profile')renderProfile();if(id==='program')renderProgram()}
-document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>go(b.dataset.view));
+function go(id){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.bottom-nav button').forEach(x=>{const active=x.dataset.view===id;x.classList.toggle('active',active);x.setAttribute('aria-current',active?'page':'false')});if(id==='journal')renderJournal();if(id==='health')renderHealth();if(id==='calendar')renderAllCalendar();if(id==='profile')renderProfile();if(id==='program')renderProgram();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.bottom-nav button').forEach(b=>b.onclick=()=>go(b.dataset.view));
 function fmtDate(s){return new Intl.DateTimeFormat('hu-HU',{year:'numeric',month:'long',day:'numeric'}).format(new Date(s+'T12:00:00'))}
 $('todayDate').textContent=fmtDate(isoToday());$('journalDate').textContent=fmtDate(isoToday());
 async function saveDay(){let rows=await all(),old=rows.find(x=>x.kind==='day'&&x.date===isoToday());let x={id:old?.id||uuid(),kind:'day',date:isoToday(),good:[...document.querySelectorAll('#goodChecks input:checked')].map(c=>c.value),goodOther:$('goodOther').value,reflection:$('reflection').value,growth:$('growth').value,gratitude:$('gratitude').value,mind:$('mind').value,createdAt:old?.createdAt||now(),updatedAt:now()};await put(x);$('saveDay').textContent='Mentve ✓';setTimeout(()=>$('saveDay').textContent='Napi bejegyzés mentése',1200);renderHomeSummary();renderJournal()}
@@ -216,7 +251,7 @@ async function saveProfile(){let data={ratings:{stress:+$('ratingStress').value,
 async function renderProfile(){let x=(await all()).find(x=>x.kind==='profile'&&x.id==='current-profile');if(!x)return;for(const [k,id] of Object.entries({stress:'ratingStress',emotion:'ratingEmotion',self:'ratingSelf',relation:'ratingRelation',energy:'ratingEnergy'})){if(x.ratings?.[k]!=null){$(id).value=x.ratings[k];$(id+'Val').textContent=x.ratings[k]+' / 5'}}$('profileFocus').value=x.focus||'';$('profileSummary').textContent='Elmentett önértékelés · '+fmtDate((x.updatedAt||x.createdAt).slice(0,10))+' · Fókusz: '+(x.focus||'még nincs megadva')}
 async function saveProgramState(){let done=[...document.querySelectorAll('#programTasks input:checked')].map(x=>x.dataset.task);await saveNamedRecord('program','week-1',{done});updateProgramProgress()}
 async function renderProgram(){let x=(await all()).find(x=>x.kind==='program'&&x.id==='week-1'),done=x?.done||[];document.querySelectorAll('#programTasks input').forEach(el=>el.checked=done.includes(el.dataset.task));let w=(await all()).find(x=>x.kind==='weekly'&&x.id==='week-1');$('weeklyReflection').value=w?.reflection||'';updateProgramProgress()}
-function updateProgramProgress(){let allTasks=[...document.querySelectorAll('#programTasks input')],done=allTasks.filter(x=>x.checked).length;$('programCount').textContent=done+' / '+allTasks.length+' feladat';$('programBar').style.width=(done/allTasks.length*100)+'%'}
+function updateProgramProgress(){let allTasks=[...document.querySelectorAll('#programTasks input')],done=allTasks.filter(x=>x.checked).length,total=allTasks.length,percent=total?done/total*100:0;$('programCount').textContent=done+' / '+total+' feladat';$('programBar').style.width=percent+'%';if($('homeProgramCount'))$('homeProgramCount').textContent=done+' / '+total+' feladat';if($('homeProgramBar'))$('homeProgramBar').style.width=percent+'%';let next=allTasks.find(x=>!x.checked),title=$('homeTaskTitle'),desc=$('homeTaskDescription');if(title&&desc){if(next){title.textContent=next.querySelector('strong')?.textContent||'Következő feladat';desc.textContent=next.querySelector('small')?.textContent||'Nyisd meg a programot a részletekért.'}else{title.textContent='A heti feladatokat teljesítetted.';desc.textContent='Nézd át a heti reflexiót, és foglald össze, mit tapasztaltál.'}}}
 async function saveWeekly(){await saveNamedRecord('weekly','week-1',{reflection:$('weeklyReflection').value});$('weeklySaved').textContent='A heti reflexió mentve.'}
 function showQuickHelp(){let situation=$('helpSituation').value,intensity=$('helpIntensity').value;const plans={
 stress:{title:'Lassítsd le a pillanatot',steps:['Tedd mindkét talpad a földre, és vedd észre, mi tart meg.','Lélegezz kényelmesen: a kilégzés legyen kissé hosszabb, mint a belégzés. Ne erőltesd.','Nevezd meg: mi az az egy dolog, amivel most ténylegesen foglalkoznod kell?','Válassz egyetlen következő, kicsi lépést.']},
